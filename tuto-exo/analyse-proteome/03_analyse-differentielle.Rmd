@@ -417,7 +417,7 @@ Comment interprétez-vous cet histogramme ?
 
 L'histogramme ci-dessous indique le nombre de valeurs numériques par patient dans le tableau de différences $D = X_{HCC} - X_{liver}$.  
 
-```{r qc_per_patient, fig.height=12, fig.width=8, out.width="60%", fig.cap="Nombre de valeurs numériques par patient dans le tableau de différences d'abondance. "}
+```{r qc_per_patient, fig.height=7, fig.width=5, out.width="60%", fig.cap="Nombre de valeurs numériques par patient dans le tableau de différences d'abondance. "}
 ## Count the number of provided and missing values per sampe (column)
 
 qc_per_patient <- data.frame(
@@ -430,7 +430,7 @@ barplot(qc_per_patient$ok_values,
         horiz = TRUE, 
         las=1, 
         col="palegreen", 
-        cex.names = 0.5)
+        cex.names = 0.6)
 
 
 ```
@@ -448,6 +448,10 @@ Comment interprétez-vous cet histogramme ?
     - **VOTRE REPONSE**
 
 - Que vous indique l'inspection de ce diagramme à bâtons en terme de qualité des données par patient ?
+
+    - **VOTRE REPONSE**
+
+- Ceci vous amènerait-il à écarter certains patients de l’analyse différentielle ? Si oui, lesquels ?
 
     - **VOTRE REPONSE**
 
